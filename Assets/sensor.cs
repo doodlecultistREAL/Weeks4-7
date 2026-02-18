@@ -5,12 +5,14 @@ using UnityEngine.Events;
 public class sensor : MonoBehaviour
 {
     public SpriteRenderer hazard;
-    public SpriteRenderer player;
+    
     public bool isInHazard = false;
     public scro bullet;
     public UnityEvent OnEnterSensor;
     public UnityEvent OnExitSensor;
     public UnityEvent<float> OnRandomNumber;
+
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -34,7 +36,6 @@ public class sensor : MonoBehaviour
                 //entered the hazard for the first time
                 OnRandomNumber.Invoke(Random.Range(1f,100f));
                 OnEnterSensor.Invoke();
-                player.color = Color.Lerp(player.color, Color.clear, Time.deltaTime);
                 isInHazard = true;
                 bullet.explode = true;
             }
@@ -53,7 +54,7 @@ public class sensor : MonoBehaviour
             {
                 //entered the hazard for the first time
                 OnExitSensor.Invoke();
-                player.color = Color.white;
+               
                 isInHazard = false;
             }
         }

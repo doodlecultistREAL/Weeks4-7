@@ -302,8 +302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7fe7907ff7c7d0644a204263a675593c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hazard: {fileID: 0}
-  player: {fileID: 6626351551195972279}
+  hazard: {fileID: 8728788224061294911, guid: 5eb10fa83bed6ea4f93b74bf86df8f9f, type: 3}
   isInHazard: 0
   bullet: {fileID: 3655533525858498127}
   OnEnterSensor:
@@ -454,4 +453,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02a51974049d0464ab5620344441707a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  player: {fileID: 8728788224061294911, guid: 5eb10fa83bed6ea4f93b74bf86df8f9f, type: 3}
   explode: 0
+  lara: {fileID: 8728788224061294911, guid: 5eb10fa83bed6ea4f93b74bf86df8f9f, type: 3}
